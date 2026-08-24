@@ -2,6 +2,21 @@
 
 This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
 
+## Content Management
+
+The source notes are maintained in a separate Obsidian vault. Articles copied into
+`docs/published` are the only documentation content included in this website.
+
+Publication status is controlled through each article's frontmatter:
+
+```yaml
+draft: true  # Keep the article out of production builds
+draft: false # Publish the article
+```
+
+Topic folders and their `_category_.json` files determine the generated sidebar
+categories and ordering.
+
 ## Requirements
 
 - Node.js 18 or later
