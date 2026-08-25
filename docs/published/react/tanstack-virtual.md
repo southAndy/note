@@ -78,7 +78,11 @@ const MyComponent = ()=>{
 
 經過爬文研究以及與 AI 討論，**會需要內層元素是為了讓瀏覽器能給正確長度的滾動條**，因為定高容器高度代表的是 **「使用者可視域」** 的尺寸，內層元素則是根據所有列表的總高（如下圖），為了能正確滾動並顯示所有虛擬化內容，內層元素是必要的架構。
 
-<img src="/react/tanstack-virtual/virtual_scroll_render.gif" style={{height: "50vh",width:"auto"}} />
+<img
+  src="/react/tanstack-virtual/virtual_scroll_render.gif"
+  alt="TanStack Virtual 透過內層容器建立完整滾動高度"
+  style={{height: "50vh", width: "auto"}}
+/>
 
 > 圖片繪製 by ChatGPT
 
@@ -99,13 +103,13 @@ const MyComponent = ()=>{
 
 實作完成！**但上述的實作只能實現 「單欄」虛擬化列表**，所以呈現結果如下：
 
-![](/react/tanstack-virtual/before.png)
+![單欄虛擬化列表的顯示結果](/react/tanstack-virtual/before.png)
 
 
 
 但是實際上，列表通常不會以單行列呈現，以我個人專案的網站為例，在桌機尺寸下就是以 Grid 方式排版，每行有四個內容。
 
-![](/react/tanstack-virtual/project.png)
+![桌面版使用四欄 Grid 排版的列表](/react/tanstack-virtual/project.png)
 
 
 還記得 tanstack 具有「**可客製化樣式**」的特性嗎？所以我就稍微根據樣式需求進行調整
@@ -168,7 +172,7 @@ const MyComponent = ()=>{
 #### Bundle 影響
 
 
-![](/react/tanstack-virtual/bundle.png)
+![安裝 TanStack Virtual 前後的 bundle 體積比較](/react/tanstack-virtual/bundle.png)
 
 實際運行打包指令比較套件安裝前後的打包體積
 
@@ -192,5 +196,4 @@ const MyComponent = ()=>{
 - FPS 監控: 使用 requestAnimationFrame 計算滾動時的幀率
 - 渲染時間: 測量虛擬化前後的 DOM 更新耗時
 - 重繪/重排次數: 透過 Performance API 追蹤
-
 

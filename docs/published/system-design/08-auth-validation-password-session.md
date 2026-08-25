@@ -1,6 +1,7 @@
 ---
 title: 從註冊到登入：用 NestJS + PostgreSQL 實作帳號驗證流程的踩坑與思考
 description: 用 NestJS + PostgreSQL 實作註冊登入後，我重新整理格式驗證、業務驗證、身份驗證、授權驗證，以及密碼雜湊、JWT、多裝置登入的設計思路。
+draft: false
 tags:
   - booking-system
   - auth

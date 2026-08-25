@@ -15,7 +15,7 @@ description: HTTP 請求的基本概念與架構解析，包含 Client-Server �
 
 HTTP 全名是 *Hypertext Transfer Protocol* 是所謂 **網頁通訊協定**，用來規範網頁跟伺服器的基本互動規則，它遵循 [Client-server model](https://en.wikipedia.org/wiki/Client%E2%80%93server_model) 架構，在這個架構下客戶端（client）跟伺服器（server）互動的模式，固定是由 client 發送請求給 server ，再由 server 回傳回應給 client，**其中由客戶端發出的請求，就是所謂的 HTTP Request。**
 
-![](https://miro.medium.com/v2/resize:fit:1266/format:webp/1*VGO2Stzs2rzpEDX7aHlkrQ.png)
+![Client 向 Server 發送 HTTP Request 並接收 Response](https://miro.medium.com/v2/resize:fit:1266/format:webp/1*VGO2Stzs2rzpEDX7aHlkrQ.png)
 
 > 圖片來源：https://medium.com/@lokeshchinni123/django-request-and-response-lifecycle-fae8f6467e3d
 
@@ -58,7 +58,7 @@ client 不限於瀏覽器，其他像是 postman 等可以發送 request 的工�
 2. http-headers
 3. http body (非必需)
 
-![](https://developer.mozilla.org/en-US/docs/Web/HTTP/Messages/httpmsgstructure2.png)
+![HTTP request 的 start-line、headers 與 body 結構](https://developer.mozilla.org/en-US/docs/Web/HTTP/Messages/httpmsgstructure2.png)
 
 > 圖片來源: MDN 
 
@@ -74,7 +74,7 @@ client 不限於瀏覽器，其他像是 postman 等可以發送 request 的工�
 
 上面了解了 Start-line 的內容後，現在進到 http headers 的部分，
 
-![](https://developer.mozilla.org/en-US/docs/Web/HTTP/Messages/http_request_headers3.png)
+![HTTP request headers 範例](https://developer.mozilla.org/en-US/docs/Web/HTTP/Messages/http_request_headers3.png)
 
 > 圖片來源: MDN 
 
@@ -84,7 +84,6 @@ client 不限於瀏覽器，其他像是 postman 等可以發送 request 的工�
 ### Http body 
 
 當你要攜帶較為敏感的資料（例如使用者資訊、信用卡資料等）時，就應該要把資料存在 Http body 內，這是為什麼呢？因為
-
 
 
 

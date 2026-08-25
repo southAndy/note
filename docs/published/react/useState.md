@@ -153,7 +153,7 @@ setObj({...obj,interest:newInterest})
 
 陣列如同物件是 mutable 的，且許多內建的陣列方法會修改原始陣列造成 mutable ，這邊我擷取了 react 官方文件內條列的比較表（如下），透過這張表可以快速知道，要避免直接使用哪些方法更新 state 。
 
-![](/usestate/array.png)
+![React 陣列更新方法的修改原陣列與建議替代方案對照表](/usestate/array.png)
 
 > 圖片來源：https://react.dev/learn/updating-arrays-in-state
 
@@ -299,11 +299,10 @@ const [number,setNumber] = useState(0)
 
 關於 batch update 的運作原理，我自己會用 [Event loop](../javascript/[js]eventloop) 中的非同步概念來理解，當 `set` 方法觸發後，實際上並不會馬上執行，而是全部會放到類似 queueing 的等待列裡面，等全部內容都執行完開始一次執行。
 
-![](https://i.imgur.com/U2Jp5VG.png)
+![React 將多次 state 更新排入佇列後進行批次渲染](https://i.imgur.com/U2Jp5VG.png)
 > 圖片來源：https://ithelp.ithome.com.tw/articles/10300091
 
 這樣的好處是避免無意義的渲染，造成多餘的效能損耗，我覺得官方文件的比喻很傳神：
 
 > 假設每次狀態改變會觸發渲染這事件，想像為服務生為客人點餐，要是沒有 batch update 機制，你可以理解為客人每調整一次菜色，服務生就要跑一次廚房，這樣不是很沒效率？有了 batch update 機制，就像是客人確定這次要點的內容後，最終再一次去通知廚房上什麼菜。
-
 

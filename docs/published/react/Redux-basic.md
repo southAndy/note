@@ -92,11 +92,11 @@ function pushToArray(arr, value) {
 > 同步操作流程圖
 
 
-![](/redux/redux-dataflow.png)
+![Redux 同步資料流](/redux/redux-dataflow.png)
 
 > 非同步操作流程圖
 
-![](/redux/redux-async.png)
+![Redux 非同步資料流](/redux/redux-async.png)
 
 
 所謂的單向資料流指的就是 **資料只能按照單一方向流程改變**，也就是你沒辦法跳過、或是反方向來改變資料，例如：跳過呼叫 `dispatch` 直接修改 state。
@@ -111,4 +111,3 @@ function pushToArray(arr, value) {
 #### 缺點
 
 1. 學習曲線高，專案引入成本也高。
-

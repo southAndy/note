@@ -16,7 +16,7 @@ draft: false
 3. Integration Tests
 4. Unit Tests
 
-![](https://blogger.googleusercontent.com/b/R29vZ2xl/AVvXsEiNVMz7lonY17EZnE25M69CiuC-tGYL-BjI_5WWw5e9JRU9iskZ-G677Idyo_MaRUvVexyglwBgId_NTDzjQ0c2sS2QKlrKVQFSNQ4tBToMpukWhpFkVbbZ0zhPB5xQ8nv7L02xey5bglq2TbFxa2A73llWphH0xwg-WEnlZiCeQZUuCAe4wgDZhhV0aw/s1600/testing.png)
+![不同測試類型依驗證範圍排列的測試金字塔](https://blogger.googleusercontent.com/b/R29vZ2xl/AVvXsEiNVMz7lonY17EZnE25M69CiuC-tGYL-BjI_5WWw5e9JRU9iskZ-G677Idyo_MaRUvVexyglwBgId_NTDzjQ0c2sS2QKlrKVQFSNQ4tBToMpukWhpFkVbbZ0zhPB5xQ8nv7L02xey5bglq2TbFxa2A73llWphH0xwg-WEnlZiCeQZUuCAe4wgDZhhV0aw/s1600/testing.png)
 
 > 圖片來源：https://www.simform.com/blog/microservice-testing-strategies/
 

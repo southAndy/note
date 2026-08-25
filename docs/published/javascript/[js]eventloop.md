@@ -33,7 +33,7 @@ console.log("3");
 3. 佇列 (callback queue)：最概略的說法就是：存放非同步的執行內容放置
 4. Web-API：執行環境（瀏覽器）提供的各種方法
 
-![](/eventloop/eventloop.png)
+![瀏覽器事件循環的 Call Stack、Web API 與 Callback Queue 架構](/eventloop/eventloop.png)
 
 > 圖片來源：https://subhra.hashnode.dev/all-about-javascript-event-loop
 
@@ -50,7 +50,7 @@ console.log("3");
 
 舉例來說，以下程式碼，圖解執行流程如下
 
-![](/eventloop/eventloop-work-easy.png)
+![同步與非同步任務在事件循環中的執行流程](/eventloop/eventloop-work-easy.png)
 
 ### 細探 callback queue 
 

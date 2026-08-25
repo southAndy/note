@@ -81,7 +81,7 @@ docs: {
 
 首先，還記得現在部落格本身就是 valut 吧，所以可以透過 Obsidian 調整所有圖片存放預設路徑為存放 `/static` 內，符合 Docusarus 的打包設定，這樣就不再需要手動搬遷文章所需圖片。
 
-![](/img-2025-08-15-173739.png)
+![Obsidian 將新附件預設存放到 static 資料夾](/img/obsidian-publish/attachment-folder-path.png)
 
 
 接著要處理的是圖片名稱格式問題，當你想將文章相關截圖直接貼上時，你會得到的圖片名稱格式是
@@ -101,7 +101,7 @@ Pasted%image%20250515154026.png
 這個問題我後來借用了  Paste Image Rename 套件解決
 
 
-![](/img-2025-08-15-171500.png)
+![Paste Image Rename 的圖片命名格式設定](/img/obsidian-publish/paste-image-rename-pattern.png)
 
 但是即便是如此，它仍然無法直接讀取，因為是超簡單實現，所以這邊我選擇以手動加上 `/` 在路徑上
 
@@ -121,7 +121,7 @@ Pasted%image%20250515154026.png
 1. 關閉 Wikilinks 的選項
 2. 選擇相對路徑模式
 
-![](../../../static/img-2025-08-15-180823.png)
+![Obsidian 使用 Markdown 相對路徑並停用 Wikilinks](/img/obsidian-publish/markdown-link-settings.png)
 
 
 
@@ -145,4 +145,3 @@ Pasted%image%20250515154026.png
 - 如果你要客製化側邊欄位的內容，還是需要手動進到專案調整側邊欄的 `.js` 檔案
 - 因為所有筆記的圖片都存放在 `/static` 下，隨著筆記數量增加，後續維護會比較困難。
 - 如果 Docusaurus 後續版本調整了設定，這套可能就不管用了。
-

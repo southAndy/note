@@ -50,6 +50,13 @@ Pull requests run the same production build check in GitHub Actions. Run it loca
 pnpm check
 ```
 
+The check validates article frontmatter and local image references before
+building the production site. To run only the content validation:
+
+```bash
+pnpm validate:content
+```
+
 To preview the production build locally:
 
 ```bash

@@ -157,10 +157,9 @@ scss: {api: 'modern', // 指定使用 Modern API
 
 將專案內剩餘以 `require` 方式引入的內容，以 `import` 方式引入。
 
-![](/cli/cli.png)
+![Vue CLI 遷移至 Vite 後搜尋專案內 require 引用的結果](/cli/cli.png)
 
 大功告成！不過現在回首來看當初做的作品真是小巧，非常適合練習呢。
 
 > 如果對於過程有興趣，附上[原始碼連結](https://github.com/southAndy/F2E--week1/commit/810c3c3180109325306b6970efe58ff993f83960)
-
 

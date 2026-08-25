@@ -160,7 +160,7 @@ export default {
 
 網站有載入效果（如下圖），等待 API 資料回傳才顯示畫面，載入樣式 `.skeleton` 添加與否是跟 `isLoading` 狀態綁定的，這個測試的目的是為了確認狀態與樣式確實綁定。
 
-![](/refactor-vue/loading.png)
+![Vue 卡片在 API 資料載入期間顯示 skeleton 樣式](/refactor-vue/loading.png)
 
 在這個測試案例，我是使用 `shallowMount` 進行元件渲染，因為我的目標是 Card 元件根層架構是否會根據狀態顯示對應樣式，不需要連同子層架構完整渲染，以下是我寫的配置。
 
@@ -261,7 +261,7 @@ describe('Card.vue', () => {
 
 圖片說明的是專案架構、內部包含的元件以及元件概要的功能說明
 
-![](/refactor-vue/structure.png)
+![Vue 專案的頁面、元件與功能架構](/refactor-vue/structure.png)
 
 ### 是否全面改寫 compositionAPI?
 
@@ -273,10 +273,9 @@ describe('Card.vue', () => {
 
 1. 以 compositionAPI 開發，可以將同個功能的狀態與功能函式聚集，而 optionAPI 則因為架構規範無法做到這件事，隨著專案體積擴大，功能維護的容易性越差越多，如同官方文件的比較圖
 
-![](https://vuejs.org/assets/composition-api-after.ZXskY_32.png)
+![Vue Composition API 將同一功能的狀態與邏輯集中管理](https://vuejs.org/assets/composition-api-after.ZXskY_32.png)
 
 2. 相關生態系與 Typescript 的支援程度，因為後續想以 typescript 進行改寫。
 
 綜合上述兩點，確認要翻寫。
-
 
