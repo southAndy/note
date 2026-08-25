@@ -1,4 +1,4 @@
-# AGENT.md
+# AGENTS.md
 
 本文件提供 coding agent 在此 repository 工作時所需的專案規範。
 
@@ -22,6 +22,7 @@
 pnpm install --frozen-lockfile # 依照 lockfile 安裝依賴
 pnpm start                     # 啟動開發伺服器與 hot reload
 pnpm build                     # 建立 production build
+pnpm check                     # 執行 CI 使用的 production build 檢查
 pnpm serve                     # 在本機預覽 production build
 pnpm clear                     # 清除 Docusaurus cache
 pnpm swizzle                   # 客製 Docusaurus theme component

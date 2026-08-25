@@ -44,6 +44,12 @@ pnpm build
 
 This command generates static content into the `build` directory and can be served using any static contents hosting service.
 
+Pull requests run the same production build check in GitHub Actions. Run it locally with:
+
+```bash
+pnpm check
+```
+
 To preview the production build locally:
 
 ```bash
