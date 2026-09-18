@@ -42,6 +42,13 @@ const config = {
       src:'https://kit.fontawesome.com/acf9539b1e.js'
 
     },
+    {
+      type: 'module',
+      src: 'https://static.cloudflareinsights.com/beacon.min.js',
+      'data-cf-beacon': JSON.stringify({
+        token: 'b7bda7424781444ba174e6464f5ba5f7',
+      }),
+    },
   ],
   presets: [
     [
